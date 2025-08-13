@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992963367829",
+    "project_id": "transbdg-firebase",
+    "storage_bucket": "transbdg-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992963367829:android:b75e014f015b43d9a31c9c",
+        "android_client_info": {
+          "package_name": "com.example.transbdglive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1CQBiY74WRrx3PSrxbWzZxbURyCEe1VE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
